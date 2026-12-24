@@ -9,9 +9,10 @@ loginForm.addEventListener('submit',(e)=>{
     console.log(finduser);
     if (finduser[0].password !== passValue) {
         alert('no no my brother')
+    }else{
+        alert('all done you will go to main page ')
+        setTimeout(() => {
+            window.location.href = 'home.html'
+        }, 1000);
     }
-    alert('all done you will go to main page ')
-    setTimeout(() => {
-        window.location.href = 'home.html'
-    }, 1000);
 })
